@@ -1,0 +1,269 @@
+function PongGame.new 0
+push constant 7
+call Memory.alloc 1
+pop pointer 0
+call ..( 0
+pop temp 0
+push constant 50
+pop this 0
+push constant 230
+push constant 229
+push constant 7
+call Bat.( 4
+pop this 0
+push constant 253
+push constant 222
+push constant 0
+push constant 511
+push constant 0
+push constant 229
+call Ball.( 6
+pop this 0
+push constant 400
+push constant 0
+call ..( 2
+pop temp 0
+push constant 0
+push constant 238
+push constant 511
+push constant 240
+call ..( 4
+pop temp 0
+push constant 22
+push constant 0
+call ..( 2
+pop temp 0
+push constant 6
+call String.new 1
+push constant 99
+call String.appendChar 2
+push constant 111
+call String.appendChar 2
+push constant 114
+call String.appendChar 2
+push constant 101
+call String.appendChar 2
+push constant 58
+call String.appendChar 2
+push constant 32
+call String.appendChar 2
+call ..( 1
+pop temp 0
+push constant 0
+pop this 0
+push constant 0
+pop this 0
+push constant 0
+pop this 0
+push constant 0
+pop this 0
+push pointer 0
+return
+function PongGame.dispose 0
+push argument 0
+pop pointer 0
+call ..( 0
+pop temp 0
+call ..( 0
+pop temp 0
+push pointer 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function PongGame.newInstance 0
+call PongGame.( 0
+pop static 0
+push constant 0
+return
+function PongGame.getInstance 0
+return
+function PongGame.run 1
+push argument 0
+pop pointer 0
+label WHILE_COND_10
+not
+not
+if-goto WHILE_END_10
+label WHILE_COND_11
+push constant 0
+eq
+not
+and
+not
+if-goto WHILE_END_11
+call Keyboard.( 0
+pop local 0
+call ..( 0
+pop temp 0
+push pointer 0
+call PongGame.PongGame. 1
+pop temp 0
+push constant 50
+call ..( 1
+pop temp 0
+goto WHILE_COND_11
+label WHILE_END_11
+push constant 130
+eq
+not
+if-goto IF_ELSE_42
+push constant 1
+call ..( 1
+pop temp 0
+goto IF_END_42
+label IF_ELSE_42
+push constant 132
+eq
+not
+if-goto IF_ELSE_43
+push constant 2
+call ..( 1
+pop temp 0
+goto IF_END_43
+label IF_ELSE_43
+push constant 140
+eq
+not
+if-goto IF_ELSE_44
+push constant 0
+not
+pop this 0
+goto IF_END_44
+label IF_ELSE_44
+label IF_END_44
+label IF_END_43
+label IF_END_42
+label WHILE_COND_12
+push constant 0
+eq
+not
+not
+and
+not
+if-goto WHILE_END_12
+call Keyboard.( 0
+pop local 0
+call ..( 0
+pop temp 0
+push pointer 0
+call PongGame.PongGame. 1
+pop temp 0
+push constant 50
+call ..( 1
+pop temp 0
+goto WHILE_COND_12
+label WHILE_END_12
+goto WHILE_COND_10
+label WHILE_END_10
+not
+if-goto IF_ELSE_45
+push constant 10
+push constant 27
+call ..( 2
+pop temp 0
+push constant 7
+call String.new 1
+push constant 97
+call String.appendChar 2
+push constant 109
+call String.appendChar 2
+push constant 101
+call String.appendChar 2
+push constant 32
+call String.appendChar 2
+push constant 79
+call String.appendChar 2
+push constant 118
+call String.appendChar 2
+push constant 101
+call String.appendChar 2
+call ..( 1
+pop temp 0
+goto IF_END_45
+label IF_ELSE_45
+label IF_END_45
+push constant 0
+return
+function PongGame.moveBall 1
+push argument 0
+pop pointer 0
+call ball.( 0
+pop this 0
+push constant 0
+gt
+eq
+not
+and
+not
+if-goto IF_ELSE_46
+pop this 0
+push constant 0
+pop local 0
+call bat.( 0
+pop local 0
+call bat.( 0
+pop local 0
+call ball.( 0
+pop local 0
+call ball.( 0
+pop local 0
+push constant 4
+eq
+not
+if-goto IF_ELSE_47
+gt
+lt
+or
+pop this 0
+not
+not
+if-goto IF_ELSE_48
+push constant 10
+add
+lt
+not
+if-goto IF_ELSE_49
+push constant 1
+neg
+pop local 0
+goto IF_END_49
+label IF_ELSE_49
+push constant 10
+sub
+gt
+not
+if-goto IF_ELSE_50
+push constant 1
+pop local 0
+goto IF_END_50
+label IF_ELSE_50
+label IF_END_50
+label IF_END_49
+push constant 2
+sub
+pop this 0
+call ..( 1
+pop temp 0
+push constant 1
+add
+pop this 0
+push constant 22
+push constant 7
+call ..( 2
+pop temp 0
+call ..( 1
+pop temp 0
+goto IF_END_48
+label IF_ELSE_48
+label IF_END_48
+goto IF_END_47
+label IF_ELSE_47
+label IF_END_47
+call ..( 1
+pop temp 0
+goto IF_END_46
+label IF_ELSE_46
+label IF_END_46
+push constant 0
+return

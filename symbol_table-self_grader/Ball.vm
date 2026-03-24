@@ -1,0 +1,334 @@
+function Ball.new 0
+push constant 15
+call Memory.alloc 1
+pop pointer 0
+pop this 0
+pop this 0
+pop this 0
+push constant 6
+sub
+pop this 0
+pop this 0
+push constant 6
+sub
+pop this 0
+push constant 0
+pop this 0
+push pointer 0
+call Ball.Ball.›A 1
+pop temp 0
+push pointer 0
+return
+function Ball.dispose 0
+push argument 0
+pop pointer 0
+push pointer 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function Ball.show 0
+push argument 0
+pop pointer 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+push pointer 0
+call Ball.Ball. 1
+pop temp 0
+push constant 0
+return
+function Ball.hide 0
+push argument 0
+pop pointer 0
+push constant 0
+call ..( 1
+pop temp 0
+push pointer 0
+call Ball.Ball. 1
+pop temp 0
+push constant 0
+return
+function Ball.draw 0
+push argument 0
+pop pointer 0
+push constant 5
+add
+push constant 5
+add
+call ..( 4
+pop temp 0
+push constant 0
+return
+function Ball.getLeft 0
+push argument 0
+pop pointer 0
+return
+function Ball.getRight 0
+push argument 0
+pop pointer 0
+push constant 5
+add
+return
+function Ball.setDestination 1
+push argument 0
+pop pointer 0
+sub
+pop this 0
+sub
+pop this 0
+call Math.( 1
+pop local 0
+call Math.( 1
+pop local 0
+lt
+pop this 0
+not
+if-goto IF_ELSE_98
+pop local 0
+pop local 0
+pop local 0
+lt
+pop this 0
+lt
+pop this 0
+goto IF_END_98
+label IF_ELSE_98
+lt
+pop this 0
+lt
+pop this 0
+label IF_END_98
+push constant 2
+call Math.multiply 2
+sub
+pop this 0
+push constant 2
+call Math.multiply 2
+pop this 0
+push constant 2
+sub
+call Math.multiply 2
+pop this 0
+push constant 0
+return
+function Ball.move 0
+push argument 0
+pop pointer 0
+push pointer 0
+call Ball.Ball. 1
+pop temp 0
+push constant 0
+lt
+not
+if-goto IF_ELSE_99
+add
+pop this 0
+goto IF_END_99
+label IF_ELSE_99
+add
+pop this 0
+not
+if-goto IF_ELSE_100
+not
+if-goto IF_ELSE_101
+push constant 4
+add
+pop this 0
+goto IF_END_101
+label IF_ELSE_101
+push constant 4
+add
+pop this 0
+label IF_END_101
+goto IF_END_100
+label IF_ELSE_100
+not
+if-goto IF_ELSE_102
+push constant 4
+sub
+pop this 0
+goto IF_END_102
+label IF_ELSE_102
+push constant 4
+sub
+pop this 0
+label IF_END_102
+label IF_END_100
+label IF_END_99
+not
+if-goto IF_ELSE_103
+not
+if-goto IF_ELSE_104
+push constant 4
+add
+pop this 0
+goto IF_END_104
+label IF_ELSE_104
+push constant 4
+add
+pop this 0
+label IF_END_104
+goto IF_END_103
+label IF_ELSE_103
+not
+if-goto IF_ELSE_105
+push constant 4
+sub
+pop this 0
+goto IF_END_105
+label IF_ELSE_105
+push constant 4
+sub
+pop this 0
+label IF_END_105
+label IF_END_103
+gt
+not
+not
+if-goto IF_ELSE_106
+push constant 1
+pop this 0
+pop this 0
+goto IF_END_106
+label IF_ELSE_106
+label IF_END_106
+lt
+not
+not
+if-goto IF_ELSE_107
+push constant 2
+pop this 0
+pop this 0
+goto IF_END_107
+label IF_ELSE_107
+label IF_END_107
+gt
+not
+not
+if-goto IF_ELSE_108
+push constant 3
+pop this 0
+pop this 0
+goto IF_END_108
+label IF_ELSE_108
+label IF_END_108
+lt
+not
+not
+if-goto IF_ELSE_109
+push constant 4
+pop this 0
+pop this 0
+goto IF_END_109
+label IF_ELSE_109
+label IF_END_109
+push pointer 0
+call Ball.Ball.D_109 1
+pop temp 0
+return
+function Ball.bounce 1
+push argument 0
+pop pointer 0
+push constant 10
+call Math.divide 2
+pop local 0
+push constant 10
+call Math.divide 2
+pop local 0
+push constant 0
+eq
+not
+if-goto IF_ELSE_110
+push constant 10
+pop local 0
+goto IF_END_110
+label IF_ELSE_110
+push constant 0
+lt
+not
+push constant 1
+eq
+and
+push constant 0
+lt
+push constant 1
+neg
+eq
+and
+or
+not
+if-goto IF_ELSE_111
+push constant 20
+pop local 0
+goto IF_END_111
+label IF_ELSE_111
+push constant 5
+pop local 0
+label IF_END_111
+label IF_END_110
+push constant 1
+eq
+not
+if-goto IF_ELSE_112
+push constant 506
+pop local 0
+push constant 50
+neg
+call Math.multiply 2
+call Math.divide 2
+pop local 0
+call Math.multiply 2
+add
+pop local 0
+goto IF_END_112
+label IF_ELSE_112
+push constant 2
+eq
+not
+if-goto IF_ELSE_113
+push constant 0
+pop local 0
+push constant 50
+call Math.multiply 2
+call Math.divide 2
+pop local 0
+call Math.multiply 2
+add
+pop local 0
+goto IF_END_113
+label IF_ELSE_113
+push constant 3
+eq
+not
+if-goto IF_ELSE_114
+push constant 250
+pop local 0
+push constant 25
+neg
+call Math.multiply 2
+call Math.divide 2
+pop local 0
+call Math.multiply 2
+add
+pop local 0
+goto IF_END_114
+label IF_ELSE_114
+push constant 0
+pop local 0 local 0
+label IF_END_16
+label IF_END_15
+label IF_END_14
+push pointer 0
+call Ball.Ball.D_14 3
+pop temp 0
+push constant 0
+return
+l IF_END_113
+label IF_END_112
+push pointer 0
+call Ball.Ball.D_112 3
+pop temp 0
+push constant 0
+return

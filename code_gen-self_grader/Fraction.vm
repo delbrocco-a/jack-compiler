@@ -1,0 +1,87 @@
+function Fraction.new 0
+push constant 2
+call Memory.alloc 1
+pop pointer 0
+pop this 0
+pop this 0
+push pointer 0
+call Fraction.Fraction.¶ T 1
+pop temp 0
+push pointer 0
+return
+function Fraction.reduce 1
+push argument 0
+pop pointer 0
+call Fraction.( 2
+pop local 0
+push constant 1
+gt
+not
+if-goto IF_ELSE_0
+call Math.divide 2
+pop this 0
+call Math.divide 2
+pop this 0
+goto IF_END_0
+label IF_ELSE_0
+label IF_END_0
+push constant 0
+return
+function Fraction.getNumerator 0
+push argument 0
+pop pointer 0
+return
+function Fraction.getDenominator 0
+push argument 0
+pop pointer 0
+return
+function Fraction.plus 1
+push argument 0
+pop pointer 0
+call other.( 0
+call Math.multiply 2
+call other.( 0
+call Math.multiply 2
+add
+pop local 0
+call other.( 0
+call Math.multiply 2
+call Fraction.( 2
+return
+function Fraction.dispose 0
+push argument 0
+pop pointer 0
+push pointer 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function Fraction.print 0
+push argument 0
+pop pointer 0
+call ..( 1
+pop temp 0
+push constant -1
+call String.new 1
+call ..( 1
+pop temp 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function Fraction.gcd 1
+label WHILE_COND_0
+push constant 0
+eq
+not
+not
+if-goto WHILE_END_0
+call Math.divide 2
+call Math.multiply 2
+sub
+pop local 0
+pop argument 0
+pop argument 0
+goto WHILE_COND_0
+label WHILE_END_0
+return

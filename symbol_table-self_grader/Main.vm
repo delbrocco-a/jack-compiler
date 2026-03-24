@@ -1,0 +1,11 @@
+function Main.main 1
+call ..( 0
+pop temp 0
+call PongGame.( 0
+pop local 0
+call ..( 0
+pop temp 0
+call ..( 0
+pop temp 0
+push constant 0
+return

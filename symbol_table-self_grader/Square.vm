@@ -1,0 +1,230 @@
+function Square.new 0
+push constant 3
+call Memory.alloc 1
+pop pointer 0
+pop this 0
+pop this 0
+pop this 0
+push pointer 0
+call Square.Square. 1
+pop temp 0
+push pointer 0
+return
+function Square.dispose 0
+push argument 0
+pop pointer 0
+push pointer 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function Square.draw 0
+push argument 0
+pop pointer 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+add
+add
+call ..( 4
+pop temp 0
+push constant 0
+return
+function Square.erase 0
+push argument 0
+pop pointer 0
+push constant 0
+call ..( 1
+pop temp 0
+add
+add
+call ..( 4
+pop temp 0
+push constant 0
+return
+function Square.incSize 0
+push argument 0
+pop pointer 0
+add
+push constant 254
+lt
+add
+push constant 510
+lt
+and
+not
+if-goto IF_ELSE_29
+push pointer 0
+call Square.Square. 1
+pop temp 0
+push constant 2
+add
+pop this 0
+push pointer 0
+call Square.Square. 1
+pop temp 0
+goto IF_END_29
+label IF_ELSE_29
+label IF_END_29
+push constant 0
+return
+function Square.decSize 0
+push argument 0
+pop pointer 0
+push constant 2
+gt
+not
+if-goto IF_ELSE_30
+push pointer 0
+call Square.Square. 1
+pop temp 0
+push constant 2
+sub
+pop this 0
+push pointer 0
+call Square.Square. 1
+pop temp 0
+goto IF_END_30
+label IF_ELSE_30
+label IF_END_30
+push constant 0
+return
+function Square.moveUp 0
+push argument 0
+pop pointer 0
+push constant 1
+gt
+not
+if-goto IF_ELSE_31
+push constant 0
+call ..( 1
+pop temp 0
+add
+push constant 1
+sub
+add
+add
+call ..( 4
+pop temp 0
+push constant 2
+sub
+pop this 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+add
+push constant 1
+add
+call ..( 4
+pop temp 0
+goto IF_END_31
+label IF_ELSE_31
+label IF_END_31
+push constant 0
+return
+function Square.moveDown 0
+push argument 0
+pop pointer 0
+add
+push constant 254
+lt
+not
+if-goto IF_ELSE_32
+push constant 0
+call ..( 1
+pop temp 0
+add
+push constant 1
+add
+call ..( 4
+pop temp 0
+push constant 2
+add
+pop this 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+add
+push constant 1
+sub
+add
+add
+call ..( 4
+pop temp 0
+goto IF_END_32
+label IF_ELSE_32
+label IF_END_32
+push constant 0
+return
+function Square.moveLeft 0
+push argument 0
+pop pointer 0
+push constant 1
+gt
+not
+if-goto IF_ELSE_33
+push constant 0
+call ..( 1
+pop temp 0
+add
+push constant 1
+sub
+add
+add
+call ..( 4
+pop temp 0
+push constant 2
+sub
+pop this 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+push constant 1
+add
+add
+call ..( 4
+pop temp 0
+goto IF_END_33
+label IF_ELSE_33
+label IF_END_33
+push constant 0
+return
+function Square.moveRight 0
+push argument 0
+pop pointer 0
+add
+push constant 510
+lt
+not
+if-goto IF_ELSE_34
+push constant 0
+call ..( 1
+pop temp 0
+push constant 1
+add
+add
+call ..( 4
+pop temp 0
+push constant 2
+add
+pop this 0
+push constant 0
+not
+call ..( 1
+pop temp 0
+add
+push constant 1
+sub
+add
+add
+call ..( 4
+pop temp 0
+goto IF_END_34
+label IF_ELSE_34
+label IF_END_34
+push constant 0
+return

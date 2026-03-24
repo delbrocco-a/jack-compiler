@@ -1,0 +1,1 @@
+gcc -std=c99 lexer.h lexer.c -o lexer;

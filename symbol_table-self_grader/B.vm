@@ -1,0 +1,7 @@
+function B.f 1
+push constant 6
+push constant 21
+push constant 1
+add
+call Math.( 2
+pop local 0

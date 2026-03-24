@@ -1,0 +1,9 @@
+function A.M 0
+push constant 100
+pop this 0
+
+push constant 100
+pop this 0
+push constant 1
+add
+return

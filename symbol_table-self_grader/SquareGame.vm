@@ -1,0 +1,169 @@
+function SquareGame.new 0
+push constant 2
+call Memory.alloc 1
+pop pointer 0
+push constant 0
+push constant 0
+push constant 30
+call Square.( 3
+pop this 0
+push constant 0
+pop this 0
+push pointer 0
+return
+function SquareGame.dispose 0
+push argument 0
+pop pointer 0
+call ..( 0
+pop temp 0
+push pointer 0
+call ..( 1
+pop temp 0
+push constant 0
+return
+function SquareGame.moveSquare 0
+push argument 0
+pop pointer 0
+push constant 1
+eq
+not
+if-goto IF_ELSE_86
+call ..( 0
+pop temp 0
+goto IF_END_86
+label IF_ELSE_86
+label IF_END_86
+push constant 2
+eq
+not
+if-goto IF_ELSE_87
+call ..( 0
+pop temp 0
+goto IF_END_87
+label IF_ELSE_87
+label IF_END_87
+push constant 3
+eq
+not
+if-goto IF_ELSE_88
+call ..( 0
+pop temp 0
+goto IF_END_88
+label IF_ELSE_88
+label IF_END_88
+push constant 4
+eq
+not
+if-goto IF_ELSE_89
+call ..( 0
+pop temp 0
+goto IF_END_89
+label IF_ELSE_89
+label IF_END_89
+push constant 5
+call ..( 1
+pop temp 0
+push constant 0
+return
+function SquareGame.run 2
+push argument 0
+pop pointer 0
+push constant 0
+pop local 0
+label WHILE_COND_12
+not
+not
+if-goto WHILE_END_12
+label WHILE_COND_13
+push constant 0
+eq
+not
+if-goto WHILE_END_13
+call Keyboard.( 0
+pop local 0
+push pointer 0
+call SquareGame.SquareGame. 1
+pop temp 0
+goto WHILE_COND_13
+label WHILE_END_13
+push constant 81
+eq
+not
+if-goto IF_ELSE_90
+push constant 0
+not
+pop local 0
+goto IF_END_90
+label IF_ELSE_90
+label IF_END_90
+push constant 90
+eq
+not
+if-goto IF_ELSE_91
+call ..( 0
+pop temp 0
+goto IF_END_91
+label IF_ELSE_91
+label IF_END_91
+push constant 88
+eq
+not
+if-goto IF_ELSE_92
+call ..( 0
+pop temp 0
+goto IF_END_92
+label IF_ELSE_92
+label IF_END_92
+push constant 131
+eq
+not
+if-goto IF_ELSE_93
+push constant 1
+pop this 0
+goto IF_END_93
+label IF_ELSE_93
+label IF_END_93
+push constant 133
+eq
+not
+if-goto IF_ELSE_94
+push constant 2
+pop this 0
+goto IF_END_94
+label IF_ELSE_94
+label IF_END_94
+push constant 130
+eq
+not
+if-goto IF_ELSE_95
+push constant 3
+pop this 0
+goto IF_END_95
+label IF_ELSE_95
+label IF_END_95
+push constant 132
+eq
+not
+if-goto IF_ELSE_96
+push constant 4
+pop this 0
+goto IF_END_96
+label IF_ELSE_96
+label IF_END_96
+label WHILE_COND_14
+push constant 0
+eq
+not
+not
+if-goto WHILE_END_14
+call Keyboard.( 0
+pop local 0
+push pointer 0
+call SquareGame.SquareGame. 1
+pop temp 0
+goto WHILE_COND_14
+label WHILE_END_14
+goto WHILE_COND_12
+label WHILE_END_12
+push constant 0
+return
